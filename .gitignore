@@ -1,0 +1,16 @@
+# Python
+*.pyc
+__pycache__/
+
+# Database
+db.sqlite3
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Static & media
+/staticfiles/
+/media/
